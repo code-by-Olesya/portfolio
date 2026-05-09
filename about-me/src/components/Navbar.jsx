@@ -16,10 +16,10 @@ const Header = () => {
             </div>
 
             <nav className="nav">
-                <Link href='#' className="navLink"><span className="hash">#</span>home</Link>
-                <Link href='#' className="navLink"><span className="hash">#</span>works</Link>
-                <Link href='#' className="navLink"><span className="hash">#</span>about me</Link>
-                <Link href='#' className="navLink"><span className="hash">#</span>contacts</Link>
+                <Link to='#' className="navLink"><span className="hash">#</span>home</Link>
+                <Link to='#' className="navLink"><span className="hash">#</span>works</Link>
+                <Link to='#' className="navLink"><span className="hash">#</span>about me</Link>
+                <Link to='#' className="navLink"><span className="hash">#</span>contacts</Link>
 
                 <div className="langWrapper">
                     <div
