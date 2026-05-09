@@ -1,5 +1,6 @@
 import React, {useState} from "react";
-import '/.Home.css'
+import { Link } from 'react-router-dom';
+import './Navbar.css'
 
 const Header = () => {
     const [isOpen, setIsOpen] = useState(false)
@@ -15,10 +16,10 @@ const Header = () => {
             </div>
 
             <nav className="nav">
-                <Link href='#' className="navLink"><span style={styles.hash}>#</span>home</Link>
-                <Link href='#' className="navLink"><span style={styles.hash}>#</span>works</Link>
-                <Link href='#' className="navLink"><span style={styles.hash}>#</span>about me</Link>
-                <Link href='#' className="navLink"><span style={styles.hash}>#</span>contacts</Link>
+                <Link href='#' className="navLink"><span className="hash">#</span>home</Link>
+                <Link href='#' className="navLink"><span className="hash">#</span>works</Link>
+                <Link href='#' className="navLink"><span className="hash">#</span>about me</Link>
+                <Link href='#' className="navLink"><span className="hash">#</span>contacts</Link>
 
                 <div className="langWrapper">
                     <div
