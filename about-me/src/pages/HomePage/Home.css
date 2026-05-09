@@ -1,0 +1,41 @@
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 10%;
+        background-color: #282c33;
+        color: #ABB2BF;
+        font-family: monospace;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: bold;
+        color: #FFFFFF;
+    }
+
+    .logoIcon {
+        color: #C778DD;
+    }
+
+    .nav {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+    }
+
+    .navLink {
+        text-decoration: none;
+        color: #ABB2BF;
+        transition: 0.3s;
+    }
+
+    .hash {
+        color: #C778DD;
+    }
+
+    .langWrapper {
+        position: relative;
+    }

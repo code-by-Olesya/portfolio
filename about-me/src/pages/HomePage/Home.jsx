@@ -1,5 +1,5 @@
 import React, {useState} from "react";
-
+import '/.Home.css'
 
 const Header = () => {
     const [isOpen, setIsOpen] = useState(false)
@@ -8,32 +8,32 @@ const Header = () => {
     const languages = ['EN', 'RU']
 
     return (
-        <header style={styles.header}>
-            <div style={styles.logo}>
-                <span style={styles.logoIcon}></span>
-                <span style={styles.logoText}></span>
+        <header className="header">
+            <div className="logo">
+                <span className="logoIcon"></span>
+                <span className="logoIcon"></span>
             </div>
 
-            <nav style={styles.nav}>
-                <a href='#' style={styles.navLink}><span style={styles.hash}>#</span>home</a>
-                <a href='#' style={styles.navLink}><span style={styles.hash}>#</span>works</a>
-                <a href='#' style={styles.navLink}><span style={styles.hash}>#</span>about me</a>
-                <a href='#' style={styles.navLink}><span style={styles.hash}>#</span>contacts</a>
+            <nav className="nav">
+                <a href='#' className="navLink"><span style={styles.hash}>#</span>home</a>
+                <a href='#' className="navLink"><span style={styles.hash}>#</span>works</a>
+                <a href='#' className="navLink"><span style={styles.hash}>#</span>about me</a>
+                <a href='#' className="navLink"><span style={styles.hash}>#</span>contacts</a>
 
-                <div style={styles.langWrapper}>
+                <div className="langWrapper">
                     <div
-                        style={styles.langCurrent}
+                        className="langCurrent"
                         onClick={() => setIsOpen(!isOpen)}
                     >
                         {lang} {isOpen? '▴' : '▾'}
                     </div>
 
                     {isOpen && (
-                        <ul style={styles.langDropDown}>
+                        <ul className="langDropDown">
                             {languages.filter(l => l !== lang).map((l) => (
                                 <li 
                                     key={l}
-                                    style={styles.langItem}
+                                    className="langItem"
                                     onClick={() => {
                                         setLang(l)
                                         setIsOpen(false)
