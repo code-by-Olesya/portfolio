@@ -10,12 +10,12 @@ function App() {
   return (
     <Router>
       <div className='App'>
-        <Routers>
+        <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/about' element={<About />} />
           <Route path='/contacts' element={<Contact />} />
           <Route path='/projects' element={<Projects />} />
-        </Routers>
+        </Routes>
       </div>
     </Router>
   );

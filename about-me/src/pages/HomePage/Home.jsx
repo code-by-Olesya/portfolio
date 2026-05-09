@@ -1,5 +1,5 @@
 import React from 'react'
-import Navbar from 'about-me/src/components/Navbar.jsx'
+import Navbar from '../../components/Navbar';
 import './Home.css'
 
 const Home = () => {
