@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lexend:wght@100..900&display=swap');
     header {
         display: flex;
         justify-content: space-between;
@@ -5,25 +6,30 @@
         padding: 20px 10%;
         background-color: #282C33;
         color: #ABB2BF;
-        font-family: monospace;
+        font-family: 'Fira code';
+        font-size: 1rem;
     }
-
     .logo {
         display: flex;
         align-items: center;
-        gap: 8px;
+        gap: 0.5rem;
         font-weight: bold;
         color: #FFFFFF;
     }
 
+    .logoText {
+        font-weight: bold;
+    }
+
     .logoIcon {
-        color: #C778DD;
+        width: 1rem;
+        height: 1rem;
     }
 
     .nav {
         display: flex;
         align-items: center;
-        gap: 32px;
+        gap: 2rem;
     }
 
     .navLink {
@@ -32,10 +38,67 @@
         transition: 0.3s;
     }
 
+    .navLink:hover {
+        color: white;
+    }
+    .navLink.active {
+        color: white;
+        font-weight: 500;
+    } 
+
     .hash {
         color: #C778DD;
     }
 
     .langWrapper {
         position: relative;
+        font-family: 'Fira Code', monospace;
+        font-size: 1rem;
+        cursor: pointer;
+        user-select: none;
+    }
+    .langCurrent {
+        display: flex;
+        align-items: center;
+        color: #ABB2BF; 
+        transition: 0.3s;
+    }
+    .langCurrent:hover {
+        color: #ffffff;
+    }
+    .activeLang {
+        color: #ffffff;
+        font-weight: bold;
+    }
+    .inactiveLang {
+        color: #ABB2BF;
+    }
+
+    .arrow {
+        font-size: 0.75rem;
+        margin-left: 0.3rem;
+        color: #ABB2BF;
+    }
+
+    .langDropDown {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: #282C33;
+        border: 1px solid #ABB2BF;
+        list-style: none;
+        padding: 0.3rem 0;
+        margin: 0.3rem 0 0 0;
+        z-index: 10;
+    }
+
+    .langItem {
+        padding: 0.3rem 1rem;
+        color: #ABB2BF;
+        transition: 0.2s;
+    }
+
+    .langItem:hover {
+        background-color: #3d4450;
+        color: #ffffff;
     }

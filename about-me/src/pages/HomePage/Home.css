@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lexend:wght@100..900&display=swap');
+    
+    *{
+        background-color: #282c33;
+        font-family: 'Fira code';
+        color: white;
+    }
     header {
         display: flex;
         justify-content: space-between;
@@ -38,4 +45,437 @@
 
     .langWrapper {
         position: relative;
+    }
+    .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 3.75rem;
+        gap: 2.5rem;
+        padding: 20px 10%;
+        color: white;
+        font-family: 'Fira code';
+    }
+    .heroText {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+    .heroText h1 {
+        font-size: 2rem;
+        font-weight: 800;
+        text-align: start;
+    }
+    .heroText p {
+        width: 70%;
+        text-align: start;
+    }
+    .accent {
+        color: #c778dd;
+        font-size: 2rem;
+        font-weight: 800;
+    }
+    .heroSub {
+        color: #abb2bf;
+        font-size: 1rem;
+    }
+    .btnPrimary {
+        background: transparent;
+        border: 1px solid #c778dd;
+        color: #ffffff;
+        padding: 0.6rem 1.2rem;
+        cursor: pointer;
+        font-family: 'Fira code';
+        transition: 0.3s;
+        width: fit-content;
+    }
+    .btnPrimary:hover {
+        background: rgba(199, 120, 221, 0.1);
+    }
+
+    .hero-image-container {
+        position: relative;
+    }
+
+    .image-placeholder {
+        width: 18rem;
+        height: 23.7rem;
+        border-bottom: 2px solid #c778dd;
+    }
+
+    .statusBox {
+        border: 1px solid #abb2bf;
+        padding: 0.6rem;
+        margin-top: 0.6rem;
+        color: #abb2bf;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+    }
+    .status-dot {
+        width: 1rem;
+        height: 1rem;
+        background-color: #c778dd;
+    }
+
+    .white-bold {
+        color: #ffffff;
+        font-weight: bold;
+    }
+    .quote-section {
+        margin: 8rem 0;
+        display: flex;
+        justify-content: flex-end;
+        gap: 30%;
+        color: white;
+        font-family: 'Fira code';
+    }
+    .quote-container {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: flex-end; 
+    }
+    .quote-main {
+        position: relative;
+        border: 1px solid #abb2bf;
+        padding: 2rem;
+        font-size: 1.5rem;
+    }
+    .quote-box {
+        border: 1px solid #abb2bf;
+        position: relative;
+        padding: 0.5rem;
+        font-size: 1.5rem;
+        max-width: 43.7rem;
+        color: white;
+        font-family: 'Fira code';
+    }
+    .quote-author {
+        position: relative;
+        border: 1px solid #abb2bf;
+        padding: 1rem;
+        font-size: 1.3rem;
+        margin-top: -1px; 
+    }
+    .quote-icon {
+        position: absolute;
+        background-color: #282c33; 
+        color: #abb2bf;
+        font-size: 40px;
+        padding: 0 8px;
+        line-height: 1;
+    }
+    .quote-start {
+        top: -1.2rem;
+        left: 1.2rem;
+    }
+    .quote-end {
+        top: -1.2rem;
+        right: 1.2rem;
+    }
+
+    .projects-header {
+        display: flex;
+        justify-content: space-between;
+        color: white;
+        margin-bottom: 2%;
+    }
+    .header-left {
+        display: flex;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+    .header-line {
+        width: 70%;
+        font-weight: 800;
+    }
+    .view-all {
+        all: unset;
+        cursor: pointer;
+    }
+    .projects-section {
+        padding: 20px 10%;
+        font-family: 'Fira code';
+    }
+    .projects_container {
+        display: flex;
+        padding: 3rem 0;
+        justify-content: space-between;
+        margin: none;
+    }
+    .projects-grid {
+        display: flex;
+        flex-direction: row;
+        gap: 0.3rem;
+    }
+
+
+    .project-card {
+        border: 1px solid white;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+        height: fit-content;
+    }
+
+    .project-image {
+        border-bottom: 1px solid #ABB2BF;
+        overflow: hidden;
+    }
+
+    .Frame28 {
+        margin-left: -11rem;
+        margin-bottom: 6rem;
+        width: 3rem;
+        height: 5rem;
+    }
+    .Reactangle25 {
+        margin-right: -11rem;
+        margin-top: 5rem;
+    }
+
+    .project-tech {
+        padding: 0.5rem;
+        border-bottom: 1px solid #ABB2BF;
+        color: #ABB2BF;
+        font-size: 1rem;
+        font-family: 'Fira Code', monospace; 
+        text-align: start;
+    }
+
+
+    .project-info {
+        padding: 1rem;
+    }
+
+    .project-title {
+        font-size: 1.5rem;
+        font-weight: 500;
+        margin-bottom: 1rem;
+        color: white;
+        text-align: start;
+    }
+
+    .project-desc {
+        font-size: 1rem;
+        color: #ABB2BF;
+        margin-bottom: 1rem;
+        text-align: start;
+    }
+
+    .project-btns {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .btn-live, .btn-cached {
+        padding: 0.25rem 0.5rem;
+        background: transparent;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+
+    .btn-live {
+        width: fit-content;
+        border: 1px solid #C778DD;
+        color: white;
+        box-shadow: 0px 3px 13px 0px #4c2856, -1em 0 2em #38373780;
+    }
+
+    .btn-live:hover {
+        transform: scale(1.05);
+
+    }
+    .navLink {
+        text-align: start;
+    }
+    .btn-cached {
+        border: 1px solid #ABB2BF;
+        color: #ABB2BF;
+    }
+
+    .btn-cached:hover {
+        border-color: white;
+        color: white;
+        transform: scale(1.05);
+    }
+    .section-title {
+        text-align: start;
+        font-size: 1.5rem;
+    }
+    .Page_home_skills {
+        padding: 20px 10%;
+    }
+    .Page_Home_skills-section {
+        display: flex;
+        justify-content: space-around;
+        padding: 3rem 0;
+        position: relative;
+    }
+
+    .Page_Home_skills-content {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        justify-content: space-between; 
+        align-items: flex-start;
+        margin-top: 12px;
+    }
+
+    .Page_Home_skills-accets {
+        position: relative;
+        width: 40%;
+        z-index: 0;
+    }
+    .Page_Home_skills-accets img {
+        position: absolute;
+    }
+    .logo_skiljs {
+        bottom: 2px;
+        left: 5px;
+    }
+    .Frame_28_2:nth-of-type(3) { /* Первая сетка (слева вверху) */
+        top: 20px;
+        left: 40px;
+    }
+    .Frame_28_2:nth-of-type(5) { /* Вторая сетка (центр) */
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .Rectangle24:nth-of-type(2) { /* Большой квадрат*/
+        top: 20px;
+        right: 300px;
+    }
+    .Rectangle24:nth-of-type(4) { /* Маленький квадрат*/
+        bottom: 30px;
+        right: 100px;
+    }
+
+    .Page_Home_skills-grid {
+        display: flex;
+        flex-direction: column; 
+        flex-wrap: wrap; 
+        height: 280px; 
+        gap: 1.5rem;
+        justify-content: flex-start;
+        align-content: flex-end; 
+    }
+
+
+    .Page_Home_skill-card {
+        border: 1px solid #ABB2BF;
+        width: 170px; 
+        height: fit-content;
+        background-color: transparent;
+        transition:0.4s ease;
+        text-align: start;
+    }
+    .Page_Home_skill-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 0px 12px #c8c8c8;;
+    }
+    .Page_Home_skill-title {
+        padding: 8px;
+        border-bottom: 1px solid #ABB2BF;
+        font-weight: bold;
+        color: white;
+        font-size: 16px;
+    }
+
+    .Page_Home_skill-list {
+        padding: 8px;
+        color: #ABB2BF;
+        line-height: 1.6;
+        font-size: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px; 
+    }
+    .about-me_section {
+        padding: 20px 10%;
+    }
+    .about-me_main {
+        display: flex;
+        justify-content: space-around;
+    }
+    .about-me_title {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+    }
+    /*.about-me_title img {
+        width: 35%;
+    }*/
+    .about-me_text {
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+        gap: 2rem;
+        padding: 3rem 0;
+    }
+    .about-me_text h3 {
+        font-size: 1rem;
+        font-weight: 300;
+        width: 50%;
+        line-height: 2;
+        
+    }
+    .about-me_text button {
+        width: fit-content;
+    }
+    .contacts_section {
+        padding: 20px 10%;
+        margin-bottom: 7rem;
+    }
+    .contacts_title {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .contacts_main {
+        display: flex;
+        justify-content: space-between;
+        padding: 3rem 0;
+    }
+    .contacts_main h3 {
+        width: 50%;
+        text-align: start;
+        font-weight: 300;
+        line-height: 2;
+    }
+    .contacts_doots {
+        position: relative;
+        z-index: 2;
+        margin-bottom: -5%;
+        margin-left: -120%;
+    }
+    .contacts_list {
+        list-style: none;
+        padding: 1.2rem;
+        border: 1px solid white;
+    }
+    .contacts_list li:first-child {
+        color: white;
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+    .contacts_list li {
+        font-size: 1rem;
+    }
+    .list_container {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+    .list_container h3 {
+        margin: 0;
+    }
+    .list_container img {
+        padding: 0;
+        margin: 0;
     }

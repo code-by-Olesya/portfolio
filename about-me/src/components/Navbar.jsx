@@ -1,5 +1,6 @@
 import React, {useState} from "react";
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
+import logoImg from '../assets/logo.svg';
 import './Navbar.css'
 
 const Header = () => {
@@ -11,22 +12,20 @@ const Header = () => {
     return (
         <header className="header">
             <div className="logo">
-                <span className="logoIcon"></span>
-                <span className="logoIcon"></span>
+                <span><img src={logoImg} alt='logo' className="logoIcon" /></span>
+                <span className="logoText">Olesya</span>
             </div>
 
             <nav className="nav">
-                <Link to='#' className="navLink"><span className="hash">#</span>home</Link>
-                <Link to='#' className="navLink"><span className="hash">#</span>works</Link>
-                <Link to='#' className="navLink"><span className="hash">#</span>about me</Link>
-                <Link to='#' className="navLink"><span className="hash">#</span>contacts</Link>
+                <NavLink  to='/' className="navLink"><span className="hash">#</span>home</NavLink>
+                <NavLink  to='/projects' className="navLink"><span className="hash">#</span>works</NavLink>
+                <NavLink  to='/about' className="navLink"><span className="hash">#</span>about me</NavLink>
+                <NavLink  to='/contacts' className="navLink"><span className="hash">#</span>contacts</NavLink>
 
                 <div className="langWrapper">
-                    <div
-                        className="langCurrent"
-                        onClick={() => setIsOpen(!isOpen)}
-                    >
-                        {lang} {isOpen? '▴' : '▾'}
+                    <div className="langCurrent" onClick={() => setIsOpen(!isOpen)}>
+                        <span className={isOpen ? "activeLang" : "inactiveLang"}>{lang}</span>
+                        <span className="arrow">{isOpen ? ' ▴' : ' ▾'}</span>
                     </div>
 
                     {isOpen && (

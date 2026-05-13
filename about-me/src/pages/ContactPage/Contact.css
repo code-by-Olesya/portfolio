@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lexend:wght@100..900&display=swap');
+
+    * {
+        background-color: #282c33;
+        font-family: 'Fira code';
+        font-size: 1rem;
+        color: white;
+        margin: 0;
+        list-style: none;
+    }
+    .Page_contacts_main {
+        padding: 20px 10%;
+    }
+    .Page_contacts_container {
+        display: flex;
+        justify-content: space-between;
+    }
+    .Page_contacts_container h3 {
+        width: 40%;
+        color: #ABB2BF;
+        font-weight: 300;
+        text-align: start;
+        line-height: 2;
+    }
+    .Page_contacts_data {
+        display: flex;
+        justify-content: flex-end;
+        gap: 2rem;
+    }
+    .contacts_list {
+        height: fit-content;
+        border-color: #ABB2BF;
+        text-align: start;
+    }
+    .contacts_list li {
+        color: #ABB2BF;
+    }
+    .Rectangle_contacts {
+        margin-right: -120%;
+        margin-bottom: -13%;
+    }
+    .all-media {
+        padding: 20px 10%; 
+    }
