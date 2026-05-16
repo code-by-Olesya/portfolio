@@ -6,13 +6,12 @@ import Reactangle from '../../assets/Rectangle_26.svg'
 import Reactangle25 from '../../assets/Rectangle_25.svg'
 import Frame28 from '../../assets/Frame_28.svg'
 import logoPurpole from '../../assets/LogoPurpule.svg'
-import Rectangle_22_2 from '../../assets/Rectangle-22.png'
-import Rectangle_22_png from '../../assets/Rectangle-22.png'
-import Rectangle_22_svg from '../../assets/Rectangle-22.png'
 import Rectangle24 from '../../assets/Rectangle_24.svg'
+import me1 from '../../assets/me.JPG'
 import Frame_28_2 from '../../assets/Frame_28-2.svg'
 import Line from '../../assets/Line(Stroke).svg'
 import Telegram from '../../assets/Telegram.svg'
+import email from '../../assets/Email.svg'
 import code4u from '../../assets/code4u.png'
 import medsina from '../../assets/medsina.png'
 import boostrify from '../../assets/boostrify.png'
@@ -23,33 +22,30 @@ import { Link } from 'react-router-dom';
 const Home = () => {
     const projectList = [
         {
-            title: "ChertNodes",
-            tech: ["HTML", "SCSS", "Python", "Flask"],
-            description: "Minecraft servers hosting",
+            title: "Code4u",
+            tech: ["Vue JS", "CSS", "HTML"],
+            description: "Online learning platfotm",
             image: code4u,
-            isCached: true
         },
         {
-            title: "ProtectX",
-            tech: ["React", "Express", "Discord.js", "Node.js", "HTML", "SCSS", "Python", "Flask"],
-            description: "Discord anti-crash bot",
-            image: medsina,
-            isCached: false
-        },
-        {
-            title: "Kahoot Answers Viewer",
-            tech: ["CSS", "Express", "Node.js"],
-            description: "Get answers to your kahoot quiz",
+            title: "Boostrify",
+            tech: ["React JS", "Node.js", "HTML", "CSS"],
+            description: "Game service for leveling up characters",
             image: boostrify,
-            isCached: false
+        },
+        {
+            title: "Medsina",
+            tech: ["CSS", "HTML", "JS"],
+            description: "AI assistant for providing medical services",
+            image: medsina,
         }
     ];
     const skillList = [
-        { title: "Languages", skills: ["TypeScript", "Lua", "Python", "JavaScript"] },
-        { title: "Databases", skills: ["SQLite", "PostgreSQL", "Mongo"] },
-        { title: "Tools", skills: ["VSCode", "Neovim", "Linux", "Figma", "XFCE", "Arch", "Git", "Font Awesome"] },
-        { title: "Other", skills: ["HTML", "CSS", "EJS", "SCSS", "REST", "Jinja"] },
-        { title: "Frameworks", skills: ["React", "Vue", "Disnake", "Discord.js", "Flask", "Express.js"] }
+        { title: "Languages", skills: ["JavaScript", "Python", "C++"] },
+        { title: "Databases", skills: ["SQLite", "PostgreSQL"] },
+        { title: "Tools", skills: ["VSCode", "Neovim", "Figma", "Cursor","Gemini", "Copilot", "Git", "GitHub"] },
+        { title: "Other", skills: ["HTML", "CSS", "EJS", "SCSS"] },
+        { title: "Frameworks", skills: ["React", "Vue"] }
     ];
     return (
         <div className='homePage'>
@@ -78,8 +74,8 @@ const Home = () => {
                 </section>
 
                 <section className='quote-section'>
-                    <div class="quote-container">
-                        <div class="quote-main">
+                    <div className="quote-container">
+                        <div className="quote-main">
                             <span><img src={Frame} alt='frame' class="quote-icon quote-start" /></span>
                             With great power comes great electricity bill
                         </div>
@@ -107,7 +103,7 @@ const Home = () => {
                             {projectList.map((project, index) => (
                                 <div className="project-card" key={index}>
                                     <div className="project-image">
-                                        <img src={project.image} alt={project.title} className='None'/>
+                                        <img src={project.image} alt={project.title} className='projects_img'/>
                                     </div>
                                     <div className="project-tech">
                                         {project.tech.join(' ')}
@@ -116,10 +112,7 @@ const Home = () => {
                                         <h3 className="project-title">{project.title}</h3>
                                         <p className="project-desc">{project.description}</p>
                                         <div className="project-btns">
-                                            <button className="btn-live">Live {'<~>'}</button>
-                                            {project.isCached && (
-                                                <button className="btn-cached">Cached {">"}=</button>
-                                            )}
+                                            <Link to='/projects'><button className="btn-live">Live {'<~>'}</button></Link>
                                         </div>
                                     </div>
                                 </div>
@@ -172,9 +165,12 @@ const Home = () => {
                             <Link to='/about'><button type='button' className='btn-live'>Read more {'->'}</button></Link>
                         </div>
                         <div className='about-me_accets'>
-                            <img src={Frame_28_2} alt='Frame_28_2' className='' />
-                            <img src={Frame_28_2} alt='Frame_28_2' className='' />
-                            <img src={Frame_28_2} alt='Frame_28_2' className='' /> 
+                            <div className="me1-wrapper">
+                                <img src={Frame_28_2} alt='Frame_28_2' className='about-me_dot dot-1' />
+                                <img src={Frame_28_2} alt='Frame_28_2' className='about-me_dot dot-2' />
+                                <img src={Frame_28_2} alt='Frame_28_2' className='about-me_dot dot-3' /> 
+                                <img src={me1} alt='me' className='me1' />
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -190,12 +186,12 @@ const Home = () => {
                         <ul className='contacts_list'>
                             <li>Message me here</li>
                             <li className='list_container'>
-                                <img src={Telegram} alt='' />
-                                <h3>!Elias#3519</h3>
+                                <img src={email} alt='' />
+                                <h3>olesya_20_07@mail.ru</h3>
                             </li>
                             <li className='list_container'>
                                 <img src={Telegram} alt='' />
-                                <h3>elias@elias.me</h3>
+                                <h3>ollessyaa_aaa</h3>
                             </li>
                         </ul>
                     </div>

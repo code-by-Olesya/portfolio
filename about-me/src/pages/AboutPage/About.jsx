@@ -4,16 +4,17 @@ import Frame_28_2 from '../../assets/Frame_28-2.svg'
 import Rectangle from '../../assets/Rectangle_24.svg'
 import LogoPurpule from '../../assets/LogoPurpule.svg'
 import Dots from '../../assets/Dots.svg'
+import me1 from '../../assets/me.JPG'
 import './About.css'
 
 
 const About = () => {
     const skillList = [
-        { title: "Languages", skills: ["TypeScript", "Lua", "Python", "JavaScript"] },
-        { title: "Databases", skills: ["SQLite", "PostgreSQL", "Mongo"] },
-        { title: "Tools", skills: ["VSCode", "Neovim", "Linux", "Figma", "XFCE", "Arch", "Git", "Font Awesome"] },
-        { title: "Other", skills: ["HTML", "CSS", "EJS", "SCSS", "REST", "Jinja"] },
-        { title: "Frameworks", skills: ["React", "Vue", "Disnake", "Discord.js", "Flask", "Express.js"] }
+        { title: "Languages", skills: ["JavaScript", "Python", "C++"] },
+        { title: "Databases", skills: ["SQLite", "PostgreSQL"] },
+        { title: "Tools", skills: ["VSCode", "Neovim", "Figma", "Cursor","Gemini", "Copilot", "Git", "GitHub"] },
+        { title: "Other", skills: ["HTML", "CSS", "EJS", "SCSS"] },
+        { title: "Frameworks", skills: ["React", "Vue"] }
     ];
     const funFacts = [
         {title: 'I like winter more than summer'}, 
@@ -28,9 +29,8 @@ const About = () => {
         <main>
             <Navbar />
             <section className='about-me'>
-                <div className="header">
+                <div className='about-me_title'>
                     <h2 className="header-title"><span className="accent">/</span>about-me</h2>
-                    <h4>Who am i?</h4>
                 </div>
                 <img src={Frame_28_2} alt='Frame_28_2' className='dots_left' />
                 <div className='pageAbout-me_text'>
@@ -44,7 +44,8 @@ const About = () => {
                     <div className='about-me_accets'>
                         <img src={Frame_28_2} alt='Frame_28_2' className='' />
                         <img src={Frame_28_2} alt='Frame_28_2' className='' />
-                        <img src={Frame_28_2} alt='Frame_28_2' className='' /> 
+                        <img src={Frame_28_2} alt='Frame_28_2' className='' />
+                        <div className="me1-wrapper"><img src={me1} alt='me' className='me1' /></div>
                     </div>
                 </div>
             </section>

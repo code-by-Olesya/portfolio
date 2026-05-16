@@ -2,7 +2,8 @@ import { Link } from 'react-router-dom';
 import logoImg from '../assets/logo.svg';
 import gitHub from '../assets/Github.svg';
 import dribble from '../assets/Dribble.svg';
-import Telegram from '../assets/Telegram.svg';
+import Telegram from '../assets/Telegram.svg';  
+import insta from '../assets/instagram.png'
 import './Footer.css'
 
 const Footer = () => {
@@ -23,7 +24,7 @@ const Footer = () => {
                     <span>Media</span>
                     <div className="assets">
                         <span><img src={gitHub} alt='gitHub' className='assetsImg' /></span>
-                        <span><img src={dribble} alt='gidribble' className='assetsImg' /></span>
+                        <span><img src={insta} alt='insta' className='social-media-accets' /></span>
                         <span><img src={Telegram} alt='Telegram' className='assetsImg' /></span>
                     </div>
                 </div>

@@ -11,3 +11,15 @@
     .header {
         padding: 20px 10%;
     }
+    .Projects-grid {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 20.6rem 20.6rem 20.6rem;
+        gap: 2rem;
+    }
+    .Projects_Reactangle25 {
+        margin-top: -50%;
+        position: relative;
+        z-index: 0;
+    }

@@ -42,3 +42,27 @@
     .all-media {
         padding: 20px 10%; 
     }
+    .social-media-accets{
+        width: 2.4rem;
+        height: 2rem;
+    }
+    .social-media {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin: 3rem 0;
+        padding: 1rem;
+        border: 1px solid;
+        border-image: linear-gradient(45deg, #a4a4a4, #707070, #f9f9f9) 1;
+        animation: rotate 3s linear infinite;
+        box-shadow: -17px 17px 20px #040404;;
+        width: 30%;
+    }
+    .all-media_container {
+        display: flex;
+        flex-direction: row;
+    }
+    .all-media_container h3 {
+        padding-top: 0.5rem;
+    }
