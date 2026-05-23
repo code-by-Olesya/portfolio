@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Lexend:wght@100..900&display=swap');
+
+    * {
+        background-color: #282c33;
+        font-family: 'Fira code';
+        font-size: 1rem;
+        color: white;
+        margin: 0;
+    }
+    .about-me {
+        padding: 20px 10%; 
+    }
+    .header-title {
+        display: flex;
+        justify-content: row;
+        font-size: 1.5rem;
+        font-weight: 800;
+        padding: 4rem 0;
+    }
+    .header-title span {
+        font-size: 1.5rem;
+        font-weight: 800;
+    }
+    .header h4 {
+        font-weight: 300;
+        display: flex;
+        padding-bottom: 5rem;
+    }
+    .pageAbout-me_text {
+        display: flex;
+        justify-content: space-between;
+        padding: 5rem 0;
+    }
+    .pageAbout-me_text h3 {
+        font-size: 1rem;
+        font-weight: 300;
+        width: 50%;
+        line-height: 2;
+        text-align: start;
+    }
+    .pageAbout-me_text span {
+        font-weight: 900;
+    }
+    .dots_left {
+        display: flex;
+        justify-content: flex-start;
+        margin-left: -13%;
+        margin-bottom: -10%;
+    }
+    .skills {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 10%;
+    }
+    .skill_grid {
+        display: flex;
+        gap: 3rem;
+        justify-content: space-around;
+    }
+    .skill-card {
+        width: 40%;
+        padding: 0.5rem;
+        text-align: start;
+        border: 1px solid #ABB2BF;
+        height: fit-content;
+        transition: 0.4s;
+    }
+    .skill-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 0px 12px #c8c8c8;
+    }
+    .skills-title {
+        border-bottom: 1px solid #ABB2BF;
+        padding-bottom: 0.3rem;
+        font-weight: 500;
+    }
+    .skills-content {
+        color: #ABB2BF;
+        width: 80%;
+    }
+    .funFacts {
+        padding: 20px 10%;
+    }
+    .funFacts_container {
+        display: flex;
+        justify-content: space-between;
+    }
+    .funFacts-grid {
+        display: flex;
+        flex-wrap: wrap;
+        width: 60%;
+        gap: 1rem;
+        padding: 3rem 0;
+    }
+    .funFacts-card {
+        border: 1px solid #ABB2BF;
+        text-align: start;
+        padding: 0.5rem;
+        width: max-content;
+        transition: 0.4s;
+    }
+    .funFacts-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 0px 12px #c8c8c8;
+    }
+    .Rectangle {
+        display: flex;
+        justify-content: flex-start;
+        margin-left: -15%;
+        margin-bottom: -10%;
+    }
+    .funFacts_accets {
+        position: relative;
+        width: 40%;
+    }
+    .funFacts_accets img {
+        position: absolute;
+    }
+    .dots:first-of-type {
+        bottom: 20%;
+        left: 10%;
+    }
+
+    .dots:last-of-type {
+        bottom: 10%;
+        right: 0; 
+    }
+
+    .LogoPurpule {
+        top: 50%;
+        left: 35%; 
+        transform: translateY(-50%);
+        z-index: 2; 
+    }
+    @media (max-width: 390px) {
+        .about-me_accets {display: none;}
+        .dots_left {display: none;}
+        .pageAbout-me_text h3 {width: 100%;}
+        .skill_grid {
+            display: flex;
+            flex-direction: column;
+        }
+        .skill-card {width: 80%;}
+    }
