@@ -42,10 +42,9 @@ const Home = () => {
     ];
     const skillList = [
         { title: "Languages", skills: ["JavaScript", "Python", "C++"] },
-        { title: "Databases", skills: ["SQLite", "PostgreSQL"] },
         { title: "Tools", skills: ["VSCode", "Neovim", "Figma", "Cursor","Gemini", "Copilot", "Git", "GitHub"] },
         { title: "Other", skills: ["HTML", "CSS", "EJS", "SCSS"] },
-        { title: "Frameworks", skills: ["React", "Vue"] }
+        { title: "Frameworks", skills: ["React"] }
     ];
     return (
         <div className='homePage'>
@@ -53,16 +52,13 @@ const Home = () => {
             <main>
                 <section className='hero'>
                     <div className='heroText'>
-                        <h1>Olesya is a <span className="accent">front-end developer</span></h1>
-                        <p className='heroSub'>
-                            He crafts responsive websites where technologies meet creativity
-                        </p>
+                        <h1>Olesya is a <span>front-end developer</span></h1>
+                        <p className='heroSub'>She crafts responsive websites where technologies meet creativity</p>
                         <Link to='/contacts' className="navLink"><button className='btn-live '>Contact me !!</button></Link>
                     </div>
 
                     <div className='hero-image-container'>
                         <div className="image-placeholder">
-                            /*Я любимая */
                             <img src={logoPurpole} alt='logo' className='logoPurpule' />
                             <img src={Dots} alt='dots' className='dots' />
                         </div>
@@ -77,12 +73,12 @@ const Home = () => {
                     <div className="quote-container">
                         <div className="quote-main">
                             <span><img src={Frame} alt='frame' class="quote-icon quote-start" /></span>
-                            With great power comes great electricity bill
+                            The most successful people are those who do what they love
                         </div>
                         
                         <div class="quote-author">
                             <span><img src={Frame} alt='frame' class="quote-icon quote-start" /></span>
-                            - Dr. Who
+                            Warren Buffett
                         </div>
                     </div>
                     <img src={Reactangle} alt='Reactangle' className='Reactangle'></img>
@@ -146,7 +142,7 @@ const Home = () => {
                                     </div>
                                 ))}
                             </div>
-                        </div>
+                        </div>  
                     </div>
                 </section>
 
@@ -157,11 +153,11 @@ const Home = () => {
                     </div>
                     <div className='about-me_main'>
                         <div className='about-me_text'>
-                            <h3>Hello, i’m Elias! <br />
+                            <h3>Hello, i’m Olesya! <br />
                                 <br />
-                                I’m a self-taught front-end developer based in Kyiv, Ukraine. I can develop responsive websites from scratch and raise them into modern user-friendly web experiences. <br />
+                                I’m a <span>front-end developer</span> based in Saint Petersburg, currently pursuing a higher technical education. I am deeply passionate about <span>crafting exceptional websites</span> — for me, web development isn’t just a career, it’s a craft that I pour my heart and soul into. I am genuinely fascinated by what I do, and that dedication reflects in every single line of code. <br />
                                 <br />
-                                Transforming my creativity and knowledge into a websites has been my passion for over a year. I have been helping various clients to establish their presence online. I always strive to learn about the newest technologies and frameworks.</h3>
+                                Transforming creative ideas into responsive, user-friendly digital experiences is my ultimate drive. Combining my technical background with a <span>love for development</span>, I’m always eager to explore <span>modern technologies</span> and frameworks to deliver high-quality web solutions.</h3>
                             <Link to='/about'><button type='button' className='btn-live'>Read more {'->'}</button></Link>
                         </div>
                         <div className='about-me_accets'>
@@ -182,16 +178,16 @@ const Home = () => {
                     </div>
                     <img src={Frame_28_2} alt='' className='contacts_doots' />
                     <div className='contacts_main'>
-                        <h3>I’m interested in freelance opportunities. However, if you have other request or question, don’t hesitate to contact me</h3>
+                        <h3>I'm interested in job offers. However, if you have any other requests or questions, please don't hesitate to contact me.</h3>
                         <ul className='contacts_list'>
                             <li>Message me here</li>
                             <li className='list_container'>
                                 <img src={email} alt='' />
-                                <h3>olesya_20_07@mail.ru</h3>
+                                <a href='https://e.mail.ru/inbox/?authid=mpic3tov.nv&back=1&dwhsplit=s10273.b1s&from=login&x-login-auth=1&reset_soft_vkid_bind=1'><h3>olesya_20_07@mail.ru</h3></a>
                             </li>
                             <li className='list_container'>
                                 <img src={Telegram} alt='' />
-                                <h3>ollessyaa_aaa</h3>
+                                <a href='https://web.telegram.org/k/?account=2'><h3>@AccounttDeletedd</h3></a>
                             </li>
                         </ul>
                     </div>

@@ -14,7 +14,7 @@ const Footer = () => {
                     <div className="contacts">
                         <span><img src={logoImg} alt='logo' className='logo'/></span>
                         <span style={{marginRight: 1 + 'rem', fontWeight: 'bold'}}>Olesya</span>
-                        <span>olesya_20_07@mail.ru</span>
+                        
                     </div>
                     <div className="speciality">
                         <span>Front-end developer</span>
@@ -23,13 +23,12 @@ const Footer = () => {
                 <div className="media">
                     <span>Media</span>
                     <div className="assets">
-                        <span><img src={gitHub} alt='gitHub' className='assetsImg' /></span>
-                        <span><img src={insta} alt='insta' className='social-media-accets' /></span>
-                        <span><img src={Telegram} alt='Telegram' className='assetsImg' /></span>
+                        <Link to='https://github.com/code-by-Oesya'><span><img src={gitHub} alt='gitHub' className='assetsImg' /></span></Link>
+                        <Link to='https://www.instagram.com/ollessyaa_aaa/'><span><img src={insta} alt='insta' className='social-media-accets' /></span></Link>
+                        <Link to='https://web.telegram.org/k/?account=2'><span><img src={Telegram} alt='Telegram' className='assetsImg' /></span></Link>
                     </div>
                 </div>
             </div>
-            <p className="text">© Copyright 2026. Made by Olesya</p>
         </footer>
     )
 }

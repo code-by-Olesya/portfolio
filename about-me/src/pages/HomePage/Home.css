@@ -67,6 +67,12 @@
         font-weight: 800;
         text-align: start;
     }
+    .heroText h1 span {
+        color: #c778dd;
+        font-size: 2rem;
+        font-weight: 800;
+
+    }
     .heroText p {
         width: 70%;
         text-align: start;
@@ -99,9 +105,22 @@
     }
 
     .image-placeholder {
+        position: relative;
         width: 18rem;
-        height: 23.7rem;
+        height: 15rem;
         border-bottom: 2px solid #c778dd;
+    }
+    .logoPurpule {
+        position: absolute;
+        left: 2rem;
+        bottom: 1rem;
+        z-index: 1; 
+    }
+    .dots {
+        position: absolute;
+        margin-top: 400px;   
+        right: -40px; 
+        z-index: 2;
     }
 
     .statusBox {
@@ -356,20 +375,20 @@
         bottom: 2px;
         left: 5px;
     }
-    .Frame_28_2:nth-of-type(3) { /* Первая сетка (слева вверху) */
+    .Frame_28_2:nth-of-type(3) { 
         top: 20px;
         left: 40px;
     }
-    .Frame_28_2:nth-of-type(5) { /* Вторая сетка (центр) */
+    .Frame_28_2:nth-of-type(5) { 
         top: 70%;
         left: 50%;
         transform: translate(-50%, -50%);
     }
-    .Rectangle24:nth-of-type(2) { /* Большой квадрат*/
+    .Rectangle24:nth-of-type(2) { 
         top: 20px;
         right: 300px;
     }
-    .Rectangle24:nth-of-type(4) { /* Маленький квадрат*/
+    .Rectangle24:nth-of-type(4) { 
         bottom: 30px;
         right: 100px;
     }
@@ -426,9 +445,7 @@
         flex-direction: row;
         gap: 1rem;
     }
-    /*.about-me_title img {
-        width: 35%;
-    }*/
+
     .about-me_text {
         display: flex;
         flex-direction: column;
@@ -442,6 +459,9 @@
         width: 50%;
         line-height: 2;
         
+    }
+    .about-me_text span{
+        font-weight: 900;
     }
     .about-me_text button {
         width: fit-content;
@@ -491,8 +511,8 @@
     }
     .about-me_accets > img:not(.me1) {
         position: absolute;
-        z-index: 2; /* Чтобы точки были поверх фото (или 1, если нужно под фото) */
-        pointer-events: none; /* Чтобы они не мешали кликам */
+        z-index: 2; 
+        pointer-events: none; 
     }
     .dot-1 {
         top: 0%;
@@ -557,4 +577,82 @@
     .list_container img {
         padding: 0;
         margin: 0;
+    }
+    .list_container a {
+        text-decoration: none;
+    }
+    @media (max-width: 390px) {
+        .hero {
+            flex-direction: column;
+            justify-content: center;
+        }
+        .projects-header {
+            flex-direction: column;
+            justify-content: center;
+            text-align: start;
+            gap: 1rem;
+        }
+        .projects-header img{
+            display: none;
+        }
+        .projects_container {
+            justify-content: center;
+            /*padding: 20px 10%;*/
+
+        }
+        .project-card {
+            width: 55%;
+        }
+        .header-left img{
+            display: none;
+        }
+        .Page_home_skills {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;    
+        }
+        .Page_Home_skills-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .Page_Home_skills-grid {
+            height: fit-content;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(5.6rem, 1fr));
+        }
+        .Page_Home_skills-accets {
+            display: none;
+        }
+        .header-left {
+            justify-content: center;
+        }
+        .Page_Home_skills-content {
+            justify-content: center;
+        }
+        .about-me_text h3{
+            justify-content: center;
+            width: 100%;
+        }
+        .about-me_accets {
+            display: none;
+        }
+        .header-line {
+            display: none;
+        }
+        .contacts_doots {
+            display: none;
+        }
+        .contacts_main {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+        .contacts_main h3 {
+            width: 100%;
+
+        }
+        .quote-section {
+            margin: 4rem 1rem;
+        }
     }

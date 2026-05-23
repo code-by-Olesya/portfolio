@@ -1,5 +1,6 @@
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer'
+import translations from '../../translations';
 import Frame28 from '../../assets/Frame_28.svg'
 import Reactangle25 from '../../assets/Rectangle_25.svg'
 import code4u from '../../assets/code4u.png'
@@ -8,6 +9,7 @@ import boostrify from '../../assets/boostrify.png'
 import bank from '../../assets/YourBank.png'
 import cal from '../../assets/cal.png'
 import caroselling from '../../assets/caroselling.png'
+import portfolio from '../../assets/Portfolio.png'
 import './Project.css'
 
 const Projects = () => {
@@ -52,7 +54,7 @@ const Projects = () => {
             title: "Portfolio",
             tech: ["React Js", "HTML", "CSS"],
             description: "You're using it now",
-            image: bank,
+            image: portfolio,
         },
     ]
     return (
@@ -64,10 +66,10 @@ const Projects = () => {
                 <h2 className="section-title"><span className="accent">#</span>comleted-websites</h2>
             </div>
             <div className='projects_container'>
-                <img src={Frame28} alt='Frame28' className='' />
+                <img src={Frame28} alt='Frame28' className='frames' />
                     <div className="Projects-grid">
                         {websites.map((project, index) => (
-                            <div className="project-card" key={index}>
+                            <div className="Project-card" key={index}>
                                 <div className="project-image">
                                     <img src={project.image} alt={project.title} className='projects_img'/>
                                 </div>

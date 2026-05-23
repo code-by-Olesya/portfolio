@@ -38,6 +38,9 @@
         line-height: 2;
         text-align: start;
     }
+    .pageAbout-me_text span {
+        font-weight: 900;
+    }
     .dots_left {
         display: flex;
         justify-content: flex-start;
@@ -114,21 +117,29 @@
     .funFacts_accets img {
         position: absolute;
     }
-    /* Левые верхние точки */
     .dots:first-of-type {
-        top: 10%;
+        bottom: 20%;
         left: 10%;
     }
 
-    /* Правые нижние точки */
     .dots:last-of-type {
         bottom: 10%;
-        right: 0; /* Они на макете прижаты к правому краю или почти уходят за него */
+        right: 0; 
     }
 
     .LogoPurpule {
         top: 50%;
-        left: 35%; /* На макете он чуть левее центрального вертикального сечения */
-        transform: translateY(-50%); /* Центрирование по вертикали */
-        z-index: 2; /* Чтобы логотип был поверх точек, если они пересекутся */
+        left: 35%; 
+        transform: translateY(-50%);
+        z-index: 2; 
+    }
+    @media (max-width: 390px) {
+        .about-me_accets {display: none;}
+        .dots_left {display: none;}
+        .pageAbout-me_text h3 {width: 100%;}
+        .skill_grid {
+            display: flex;
+            flex-direction: column;
+        }
+        .skill-card {width: 80%;}
     }

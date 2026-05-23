@@ -102,3 +102,91 @@
         background-color: #3d4450;
         color: #ffffff;
     }
+    .burger {
+        display: none;
+    }
+    @media (max-width: 390px) {
+        .burger {
+            display: block;
+            position: relative;
+            width: 32px;
+            height: 24px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            z-index: 150; 
+            padding: 0;
+        }
+        .burger::before, .burger::after, .burger span {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: #abb2bf; 
+            left: 0;
+            transition: all 0.3s ease-in-out; 
+        }
+        .burger::before {
+            content: '';
+            top: 0;
+        }
+        .burger::after {
+            content: '';
+            bottom: 0;
+        }
+        .burger span {
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .burger.active::before {
+            transform: rotate(45deg);
+            top: 11px;
+            background-color: #c778dd; 
+        }
+        .burger.active span {
+            opacity: 0;
+            transform: translateX(-10px); 
+        }
+
+        .burger.active::after {
+            transform: rotate(-45deg);
+            bottom: 11px;
+            background-color: #c778dd;
+        }
+        .nav {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+            position: fixed;
+            top: 0;
+            left: -100%; 
+            width: 100%;
+            height: 100vh;
+            background-color: #282c33;
+            transition: left 0.4s ease-in-out; 
+            z-index: 120;
+        }
+        .nav.active {
+            left: 0; 
+        }
+        .navLink {
+            color: #abb2bf;
+            text-decoration: none;
+            font-size: 26px; 
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .navLink.active, 
+        .navLink:hover {
+            color: #ffffff;
+        }
+        .hash {
+            color: #c778dd; 
+            margin-right: 4px;
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+    }
