@@ -581,7 +581,7 @@
     .list_container a {
         text-decoration: none;
     }
-    @media (max-width: 390px) {
+    @media (max-width: 540px) {
         .hero {
             flex-direction: column;
             justify-content: center;

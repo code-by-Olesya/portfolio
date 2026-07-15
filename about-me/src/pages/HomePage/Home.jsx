@@ -38,7 +38,7 @@ const Home = () => {
             tech: ["CSS", "HTML", "JS"],
             description: "AI assistant for providing medical services",
             image: medsina,
-        }
+        },
     ];
     const skillList = [
         { title: "Languages", skills: ["JavaScript", "Python", "C++"] },

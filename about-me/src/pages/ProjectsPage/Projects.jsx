@@ -56,6 +56,18 @@ const Projects = () => {
             description: "You're using it now",
             image: portfolio,
         },
+        {
+            title: "Meneo",
+            tech: ["CSS", "HTML", "JS"],
+            description: "Telegram app",
+            image: meneo,
+        },
+        {
+            title: "Steam store",
+            tech: ["CSS", "HTML", "JS", "PHP"],
+            description: "Steam key store",
+            image: steam,
+        }
     ]
     return (
         <main>
