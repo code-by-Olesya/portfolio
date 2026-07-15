@@ -10,6 +10,8 @@ import bank from '../../assets/YourBank.png'
 import cal from '../../assets/cal.png'
 import caroselling from '../../assets/caroselling.png'
 import portfolio from '../../assets/Portfolio.png'
+import meneo from '../../assets/meneo.png'
+import steam from '../../assets/steam.png'
 import './Project.css'
 
 const Projects = () => {
